@@ -3,7 +3,7 @@ FROM scratch AS ctx
 COPY build_files /
 
 # Bootc base files for Debian
-FROM docker.io/library/debian:trixie
+FROM docker.io/library/debian:trixie@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c
 
 COPY system_files /
 LABEL containers.bootc="1"
